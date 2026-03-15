@@ -1,0 +1,47 @@
+{
+  "iata": "LIS",
+  "name": "Lisboa",
+  "tagline": "La ciudad de los mil miradores y el mejor marisco de Europa",
+  "imageSlug": "lisbon",
+  "tags": ["historia", "gastronomía", "playa cercana", "vida nocturna"],
+  "context": {
+    "highlights": [
+      "Barrio de Alfama y el Castillo de São Jorge",
+      "Tranvía 28 atravesando el centro histórico",
+      "Pastéis de Belém en la pastelería original",
+      "Belem y el Monasterio de los Jerónimos",
+      "Noches de fado en Mouraria"
+    ],
+    "bestTime": "Primavera (abril-junio) y otoño (septiembre-octubre). Verano muy turístico.",
+    "neighborhoods": [
+      {
+        "name": "Alfama",
+        "vibe": "Barrio histórico, fado, callejuelas empedradas. Muy fotogénico."
+      },
+      {
+        "name": "Bairro Alto",
+        "vibe": "Vida nocturna, bares de vino, restaurantes modernos."
+      },
+      {
+        "name": "LX Factory",
+        "vibe": "Mercado creativo, restaurantes hipster, tiendas de diseño."
+      },
+      {
+        "name": "Belém",
+        "vibe": "Monumentos históricos, museos, frente al Tejo. Media hora del centro."
+      }
+    ],
+    "mustTry": [
+      "Pastel de nata en Pastéis de Belém",
+      "Bacalhau à brás (bacalao)",
+      "Bifanas (bocadillo de cerdo)",
+      "Vino verde y ginjinha (licor de cereza)"
+    ],
+    "avoid": [
+      "Zona Rossio a la hora del almuerzo (precios turísticos)",
+      "Taxis no regulados en el aeropuerto",
+      "Restaurantes con foto en la carta en Alfama (trampa turística)"
+    ],
+    "transport": "Metro excelente. Tranvía 28 para turismo. Uber disponible y barato. Para Sintra: tren desde Rossio (45 min, 2.50€)."
+  }
+}
